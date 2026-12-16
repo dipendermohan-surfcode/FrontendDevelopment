@@ -70,6 +70,11 @@ h1 {
   margin-bottom: 0.5rem;
   font-weight: 600;
 }
+
+.terms-green {
+  color: #1a7f37;
+}
+
 h2 {
   font-size: 1.35rem;
   margin-top: 2.5rem;
