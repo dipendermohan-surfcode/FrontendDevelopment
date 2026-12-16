@@ -11,6 +11,10 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  # deploy-pages looks the artifact up by id, which means listing the run's
+  # artifacts. Without this it gets an empty list and reports "Found 0
+  # artifact(s)" rather than a permission error.
+  actions: read
 
 concurrency:
   group: pages
