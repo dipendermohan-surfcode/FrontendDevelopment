@@ -4,6 +4,7 @@
   --ink: #16191d;
   --ink-soft: #4a5059;
   --paper: #ffffff;
+  --gray-bg: #f5f6fa;
   --accent: #176ca6;
   --border: #e5e7eb;
   --radius: 6px;
@@ -13,7 +14,7 @@
 html {
   box-sizing: border-box;
   font-size: 16px;
-  background: var(--paper);
+  background: var(--gray-bg);
   color: var(--ink);
 }
 *, *:before, *:after {
@@ -23,7 +24,7 @@ body {
   margin: 0;
   font-family: system-ui, sans-serif;
   line-height: 1.6;
-  background: var(--paper);
+  background: var(--gray-bg);
   color: var(--ink);
 }
 
